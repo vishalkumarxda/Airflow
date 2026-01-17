@@ -1,0 +1,2 @@
+apache-airflow-providers-common-io
+apache-airflow-providers-amazon[s3fs]
